@@ -45,9 +45,9 @@ jobs:
           tool_dir="$RUNNER_TEMP/codetelemetry-pulumi"
           mkdir -p "$tool_dir"
           curl --fail --silent --show-error --location \
-            https://get.pulumi.com/releases/sdk/pulumi-v3.268.0-linux-x64.tar.gz \
+            https://get.pulumi.com/releases/sdk/pulumi-v3.280.0-linux-x64.tar.gz \
             --output "$tool_dir/pulumi.tar.gz"
-          echo '903cafeaa9f6327e4bf53a8b7b99ae660f26198acfa804a2f982bf5de3f1de0b  '"$tool_dir/pulumi.tar.gz" | sha256sum --check
+          echo 'f964ca7f939b6a991ed69708f8635b873bcebdef5b0e4d01f7fcf50a87d89642  '"$tool_dir/pulumi.tar.gz" | sha256sum --check
           tar -xzf "$tool_dir/pulumi.tar.gz" -C "$tool_dir"
           echo "$tool_dir/pulumi" >> "$GITHUB_PATH"
       - name: Build provider, generate SDK and install locked dependencies

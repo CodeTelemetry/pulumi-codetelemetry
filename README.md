@@ -21,7 +21,7 @@ Resources exposed by the generated SDK:
 
 ## Setup and deployment
 
-Requires Node.js 22+, npm, Git, Go 1.26+, and Pulumi CLI 3.268.0+. Terraform CLI is not
+Requires Node.js 22+, npm, Git, Go 1.26+, and Pulumi CLI 3.280.0+. Terraform CLI is not
 required. From the repository root:
 
 ```bash
@@ -31,7 +31,7 @@ npm run typecheck
 
 Setup builds the Terraform provider at a pinned public revision into `bin/`, generates the SDK into
 `sdks/`, and installs Node dependencies with `npm ci` using the committed lockfile. The bridge is pinned to 1.5.0 and Pulumi's
-Node SDK to 3.268.0. Generated SDKs, binaries, and dependencies are ignored by Git.
+Node SDK to 3.280.0. Generated SDKs, binaries, and dependencies are ignored by Git.
 Run setup after cloning, moving the project, or changing hosts. To build a local
 provider checkout instead, set `CODETELEMETRY_PROVIDER_DIR` to it; to build
 another public revision, set `CODETELEMETRY_PROVIDER_REF`. SDK generation uses a temporary local backend and requires no
